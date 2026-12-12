@@ -11,7 +11,7 @@ require (
 	github.com/dsnet/compress v0.0.1
 	github.com/google/uuid v1.6.0
 	github.com/hashicorp/golang-lru/v2 v2.0.7
-	github.com/klauspost/compress v1.19.2
+	github.com/klauspost/compress v1.20.2
 	github.com/pierrec/lz4/v4 v4.1.29
 	github.com/stangelandcl/ppmd v0.1.1
 	go4.org v0.0.0-20260112195520-a5071408f32f
