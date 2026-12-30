@@ -3,7 +3,7 @@ module github.com/inpadi/7zip
 go 1.27.0
 
 require (
-	github.com/andybalholm/brotli v1.2.2
+	github.com/andybalholm/brotli v1.2.7
 	github.com/bodgit/plumbing v1.3.0
 	github.com/bodgit/windows v1.0.1
 	github.com/carbon-os/diskiso v0.0.0-20260512081926-02be1af4d8be
